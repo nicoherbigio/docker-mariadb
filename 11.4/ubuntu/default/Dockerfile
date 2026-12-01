@@ -1,4 +1,4 @@
-FROM mariadb:11.4.13-noble
+FROM mariadb:11.4.14-noble
 
 LABEL maintainer="Nico Herbig <nico@nicoherbig.io>"
 
